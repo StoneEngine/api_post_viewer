@@ -72,6 +72,14 @@ class _PostListScreenState extends State<PostListScreen> {
                             fontWeight: FontWeight.bold,
                           ),
                         ),
+                        const SizedBox(height: 5),
+                        Text(
+                          'UserID: ${post.userId}',
+                          style: const TextStyle(
+                            fontSize: 14,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
                         const SizedBox(height: 8),
                         Text(
                           post.body,
